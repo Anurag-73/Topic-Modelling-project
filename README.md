@@ -5,6 +5,7 @@ Groups 200 NPR news articles into 4 topics with Latent Dirichlet Allocation (LDA
 <p align="center">
   <img src="images/top-words-per-topic.png" alt="Top 10 words per LDA topic" width="600">
 </p>
+
 ## Overview
 Topic modeling finds groups of words that often appear together, without any labels. The dataset has 200 NPR news articles in one column (`Article`), with no missing values or duplicates. The text is cleaned with NLTK, turned into word counts, and an LDA model with 4 topics is trained with scikit-learn. Each article is then assigned to its most likely topic.
 
@@ -34,7 +35,6 @@ Topic 1 is mostly US politics (Trump, Russia), topic 0 has science words (study,
 │   └── top-words-per-topic.png
 ├── notebooks/
 │   └── topic-modeling.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
